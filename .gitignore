@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# generated output - the pipeline rebuilds it
+site/
+out/
+stage/
+shots/
+*.log
+
+# scraped source data and fetched images: not mine to redistribute
+data/raw/
+img/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# OS
+Thumbs.db
+.DS_Store
