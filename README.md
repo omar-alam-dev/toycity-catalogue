@@ -26,8 +26,9 @@ catalogue.py   import 272 scraped listings, deduplicate to 173 products,
                normalise prices, ages and departments
 assets.py      fetch and process product images, write them once, reference
                them from both language trees
-build_site.py  generate 386 HTML pages: 173 English products, 173 Arabic,
-               8 departments, 6 age bands, and the structural pages
+build_site.py  generate 386 HTML pages, 193 per language: 173 products and
+               20 structural pages (home, all toys, ages, gift finder,
+               ordering, saved list, 8 departments, 6 age bands)
 qa_site.py     load the generated pages and assert against the rendered DOM
 stage.py       copy only public files into a staging folder for deploy
 shoot.py       capture screenshots for review
@@ -37,8 +38,9 @@ Arabic pages carry the same filenames with an `ar-` prefix
 (`build_site.py:38`), so a product has exactly one slug in both languages
 and the hreflang pair is mechanical rather than hand-maintained.
 
-Output: **173 English product pages, 173 Arabic product pages, 22
-structural pages, 386 HTML files, 170 images.** Those numbers come from
+Output: **386 HTML files, 193 per language: 173 product pages and 20
+structural pages each (so 346 product pages and 40 structural pages in
+all), plus 170 images.** Those numbers come from
 crawling the live site, not from a build log.
 
 ## Three bugs the checks caught
